@@ -201,7 +201,7 @@ VITE_APP_APP_ID=
 
 ---
 
-🌸 **FleurEase** — Built with love for ITCP318
+🌸 **FleurEase**
 
 **[https://fleur-ease.vercel.app](https://fleur-ease.vercel.app)**
 
